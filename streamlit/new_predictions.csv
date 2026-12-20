@@ -1,0 +1,371 @@
+listing_id,latitude,longitude,accommodates,bathrooms,bedrooms,beds,minimum_nights,neighbourhood_cleansed,property_type,room_type,predicted_price
+1635474375849495552,51.55323426019771,-0.1408877223730087,3,1.0,2.0,2.0,2.0,Camden,Entire rental unit,Entire home/apt,199.91
+969660926911324748,51.49748959999999,-0.1796687,1,1.0,1.0,1.0,1.0,Kensington and Chelsea,Private room in rental unit,Private room,93.57
+1461150069242762555,51.48709,-0.18877,6,1.5,2.0,2.0,1.0,Kensington and Chelsea,Entire rental unit,Entire home/apt,323.98
+1027702781305743736,51.52664659523604,-0.1401326930988195,4,1.0,1.0,1.0,2.0,Camden,Entire rental unit,Entire home/apt,216.83
+27857638,51.54106,-0.17699,4,1.5,2.0,2.0,7.0,Camden,Entire rental unit,Entire home/apt,244.5
+1406672198832177420,51.49329685170381,-0.1679230901726927,2,1.0,1.0,1.0,1.0,Kensington and Chelsea,Entire rental unit,Entire home/apt,267.03
+1305826487291629323,51.49784981203705,-0.16449686139822,1,1.0,0.0,1.0,7.0,Kensington and Chelsea,Entire rental unit,Entire home/apt,158.66
+1277463095090622397,51.52934717105752,-0.1757894736412801,4,1.0,2.0,2.0,1.0,Westminster,Entire rental unit,Entire home/apt,290.65
+1146536182119845198,51.5494835259946,-0.1402537152171135,3,1.0,1.0,2.0,1.0,Camden,Entire rental unit,Entire home/apt,142.5
+1465169468493404665,51.51503,-0.17429,2,1.0,1.0,1.0,1.0,Westminster,Room in hotel,Private room,92.52
+1626064864942176984,51.48546959999999,-0.1889755,4,2.0,2.0,2.0,2.0,Kensington and Chelsea,Entire rental unit,Entire home/apt,297.67
+583241022638104383,51.48935,-0.16227,2,1.0,1.0,1.0,4.0,Kensington and Chelsea,Entire condo,Entire home/apt,256.86
+604903582882130873,51.52605,-0.13687,4,2.0,1.0,2.0,1.0,Camden,Private room in condo,Private room,81.9
+1247779541465690050,51.5152338311832,-0.1632815283543824,5,1.0,2.0,2.0,1.0,Westminster,Entire rental unit,Entire home/apt,284.98
+1618853203756331969,51.51347,-0.17931,2,1.0,1.0,1.0,7.0,Westminster,Entire rental unit,Entire home/apt,151.48
+23368820,51.49451,-0.18831,2,1.0,1.0,0.0,2.0,Kensington and Chelsea,Entire rental unit,Entire home/apt,187.27
+1641965001645943958,51.52433923302144,-0.197157601050111,4,0.0,1.0,2.0,2.0,Westminster,Entire rental unit,Entire home/apt,168.1
+894006892595053866,51.51175,-0.19254,4,1.0,1.0,3.0,1.0,Westminster,Room in hotel,Private room,122.55
+912869406197292894,51.52004949902039,-0.1629158905536725,3,1.0,1.0,1.0,3.0,Westminster,Entire rental unit,Entire home/apt,234.14
+1240542513059075490,51.52143607431261,-0.2083020171143118,5,1.5,3.0,3.0,1.0,Kensington and Chelsea,Entire rental unit,Entire home/apt,351.58
+1419726474794981848,51.4999,-0.15896,2,1.0,1.0,1.0,1.0,Kensington and Chelsea,Entire rental unit,Entire home/apt,530.74
+1364555382857682870,51.51029,-0.12511,4,2.0,2.0,2.0,1.0,Westminster,Entire rental unit,Entire home/apt,598.84
+1542642317442841336,51.4913283257353,-0.1650606874188294,2,1.0,1.0,1.0,1.0,Kensington and Chelsea,Entire condo,Entire home/apt,246.64
+18192198,51.54546,-0.16462,2,1.0,1.0,1.0,2.0,Camden,Entire guesthouse,Entire home/apt,172.03
+1644143554357367605,51.49884130139873,-0.1636697569901644,3,1.0,,1.0,2.0,Kensington and Chelsea,Entire rental unit,Entire home/apt,293.95
+51875725,51.49387,-0.17748,4,1.0,1.0,2.0,1.0,Kensington and Chelsea,Entire condo,Entire home/apt,254.05
+628858335679783868,51.49419784545898,-0.190880000591278,2,1.0,1.0,1.0,3.0,Kensington and Chelsea,Entire rental unit,Entire home/apt,157.14
+45197258,51.49264,-0.13078,3,1.0,1.0,1.0,3.0,Westminster,Private room in rental unit,Private room,118.88
+1620970134815501805,51.49739,-0.20852,3,1.0,0.0,2.0,1.0,Kensington and Chelsea,Entire rental unit,Entire home/apt,161.63
+1377341861087425460,51.51690043773158,-0.0772310189448988,4,1.0,1.0,3.0,1.0,City of London,Entire rental unit,Entire home/apt,211.66
+19977938,51.50965817272438,-0.1931590759929973,3,1.0,1.0,1.0,1.0,Kensington and Chelsea,Entire rental unit,Entire home/apt,150.66
+48709546,51.55119,-0.14194,3,1.0,1.0,2.0,2.0,Camden,Entire rental unit,Entire home/apt,149.82
+27100465,51.51717376708984,-0.1859149932861328,6,2.0,4.0,4.0,2.0,Westminster,Entire rental unit,Entire home/apt,372.21
+1299883298097489724,51.5234772,-0.1402191,4,1.0,1.0,2.0,2.0,Camden,Entire rental unit,Entire home/apt,226.78
+1303714603012777662,51.53575869058759,-0.1406026888064503,2,1.0,1.0,1.0,2.0,Camden,Private room in home,Private room,99.41
+1391474548456383730,51.51323036021881,-0.1783156593357371,2,1.0,1.0,1.0,1.0,Westminster,Entire place,Entire home/apt,157.91
+1620921814605217508,51.50429831422805,-0.2164638927786317,2,1.0,1.0,1.0,1.0,Kensington and Chelsea,Entire rental unit,Entire home/apt,192.91
+933958760650033051,51.51698272476256,-0.2097217989499977,6,2.0,2.0,2.0,2.0,Kensington and Chelsea,Entire rental unit,Entire home/apt,325.65
+1524490557332589062,51.53787772726294,-0.1420590541061361,2,1.0,1.0,0.0,2.0,Camden,Entire rental unit,Entire home/apt,279.42
+17427043,51.52784019377058,-0.1207467417579695,4,1.0,2.0,2.0,1.0,Camden,Entire rental unit,Entire home/apt,212.6
+1575233466018600673,51.52225,-0.1512,8,3.0,2.0,4.0,1.0,Westminster,Entire serviced apartment,Entire home/apt,673.52
+1050627257483284204,51.49177,-0.14024,4,1.0,2.0,4.0,3.0,Westminster,Entire rental unit,Entire home/apt,360.81
+1376893829626964982,51.48624663963279,-0.1346904736137472,5,1.0,1.0,3.0,1.0,Westminster,Entire rental unit,Entire home/apt,247.03
+969350614520162933,51.51793122035644,-0.20271994388864,4,1.0,1.0,2.0,4.0,Kensington and Chelsea,Entire rental unit,Entire home/apt,212.35
+1044356,51.54117,-0.13793,5,1.0,1.0,1.0,4.0,Camden,Entire rental unit,Entire home/apt,245.73
+1477450492542649774,51.494873,-0.1875972,5,2.0,2.0,3.0,1.0,Kensington and Chelsea,Entire rental unit,Entire home/apt,457.27
+37982225,51.51908,-0.15643,2,1.0,1.0,1.0,1.0,Westminster,Entire serviced apartment,Entire home/apt,233.88
+2221286,51.51871,-0.21031,4,1.0,2.0,2.0,6.0,Kensington and Chelsea,Entire rental unit,Entire home/apt,274.1
+1367965628294207854,51.53024205761394,-0.1337103160880445,2,1.0,0.0,1.0,1.0,Camden,Entire rental unit,Entire home/apt,195.97
+1342744193580231027,51.53635,-0.1333,1,1.0,1.0,1.0,2.0,Camden,Private room in rental unit,Private room,80.91
+1089728392321702514,51.51471,-0.13599,6,1.0,2.0,3.0,3.0,Westminster,Entire rental unit,Entire home/apt,423.39
+1228919887775827590,51.48840053782116,-0.1667678792502585,4,1.0,2.0,2.0,6.0,Kensington and Chelsea,Entire rental unit,Entire home/apt,349.77
+631030861192339111,51.51775,-0.13694,6,2.0,2.0,2.0,1.0,Westminster,Entire condo,Entire home/apt,473.6
+1293373047569543401,51.5145353381585,-0.1628759033075666,5,1.0,1.0,1.0,5.0,Westminster,Entire rental unit,Entire home/apt,289.4
+1160682706756906394,51.54269304015743,-0.1560477112610552,5,2.0,3.0,1.0,3.0,Camden,Entire rental unit,Entire home/apt,421.3
+1164254997989750708,51.513649696412976,-0.1933456502555555,4,2.5,2.0,2.0,4.0,Westminster,Entire home,Entire home/apt,391.81
+53123748,51.49342,-0.17889,3,1.0,1.0,1.0,5.0,Kensington and Chelsea,Entire serviced apartment,Entire home/apt,281.22
+1004443066900080302,51.4932897,-0.1683004,2,1.0,1.0,1.0,2.0,Kensington and Chelsea,Entire rental unit,Entire home/apt,198.89
+1361568421292732261,51.52553,-0.12449,3,2.0,1.0,2.0,1.0,Camden,Private room in rental unit,Private room,100.57
+1113914587589364252,51.54430665762762,-0.1541437975403687,11,2.0,3.0,7.0,1.0,Camden,Entire rental unit,Entire home/apt,401.15
+1531926529635074779,51.53878710000001,-0.1407651,4,2.0,2.0,2.0,2.0,Camden,Entire rental unit,Entire home/apt,331.05
+50107978,51.51224,-0.12217,10,2.0,4.0,4.0,2.0,Westminster,Entire condo,Entire home/apt,716.35
+1421604119394451400,51.48794,-0.13492,14,3.0,4.0,5.0,2.0,Westminster,Entire home,Entire home/apt,621.97
+1018978673415769146,51.51261,-0.19998,2,1.0,1.0,1.0,1.0,Kensington and Chelsea,Entire rental unit,Entire home/apt,169.5
+14243284,51.51618,-0.1965,2,1.0,1.0,1.0,7.0,Westminster,Entire rental unit,Entire home/apt,182.77
+665031829721020514,51.54402105706853,-0.1958136631625885,1,1.0,1.0,1.0,5.0,Camden,Private room in condo,Private room,73.3
+51859378,51.49466,-0.17698,4,1.0,1.0,2.0,1.0,Kensington and Chelsea,Entire condo,Entire home/apt,255.26
+1430399515204401693,51.5154316,-0.1803354,5,1.0,2.0,3.0,1.0,Westminster,Entire rental unit,Entire home/apt,276.69
+916099492777622163,51.51577877685151,-0.1954909908216358,1,1.0,1.0,1.0,3.0,Westminster,Private room in condo,Private room,87.7
+1262239280167831461,51.526747165790354,-0.1668994493752516,2,1.0,1.0,1.0,1.0,Westminster,Private room in rental unit,Private room,95.12
+1556586522859951426,51.5130038,-0.100632,4,1.0,1.0,2.0,1.0,City of London,Entire serviced apartment,Entire home/apt,216.55
+1137608286485798935,51.53734,-0.15334,2,1.0,1.0,1.0,1.0,Westminster,Entire rental unit,Entire home/apt,227.68
+1482432228992028706,51.52186,-0.22269,5,2.5,3.0,3.0,2.0,Kensington and Chelsea,Entire home,Entire home/apt,422.25
+1436117525765743419,51.5198536287094,-0.2099911496043205,2,1.0,1.0,1.0,4.0,Kensington and Chelsea,Entire rental unit,Entire home/apt,179.45
+1002398552909136820,51.51362975505885,-0.1277495920658111,4,1.0,2.0,2.0,1.0,Camden,Entire rental unit,Entire home/apt,267.0
+1212330357686021652,51.49079645170512,-0.1627580573616515,6,3.0,3.0,3.0,2.0,Kensington and Chelsea,Entire rental unit,Entire home/apt,599.54
+1064420964973161096,51.52252346702794,-0.1852083781681079,2,1.0,1.0,2.0,7.0,Westminster,Entire rental unit,Entire home/apt,142.49
+1501592596085871106,51.51579087311287,-0.1357133009747903,6,2.0,2.0,3.0,4.0,Westminster,Entire rental unit,Entire home/apt,459.6
+1090592359681442365,51.50691344148438,-0.1980569855972025,5,2.0,3.0,3.0,1.0,Kensington and Chelsea,Entire rental unit,Entire home/apt,416.82
+1587224578232823127,51.4970711591261,-0.1643476074649209,6,2.5,3.0,3.0,1.0,Kensington and Chelsea,Entire rental unit,Entire home/apt,839.92
+1365972406269645285,51.49236791362134,-0.1627111314851954,2,1.0,1.0,1.0,2.0,Kensington and Chelsea,Entire rental unit,Entire home/apt,223.45
+1008663583225942794,51.48181,-0.17897,2,1.0,1.0,1.0,1.0,Kensington and Chelsea,Private room in guest suite,Private room,128.49
+23388344,51.51085,-0.19524,6,2.0,3.0,4.0,5.0,Kensington and Chelsea,Entire condo,Entire home/apt,424.04
+1307997197004860805,51.49465,-0.19157,2,1.0,1.0,1.0,1.0,Kensington and Chelsea,Entire serviced apartment,Entire home/apt,141.54
+1358851543506280784,51.51882965324842,-0.1063135131483649,3,1.0,1.0,2.0,1.0,Camden,Entire rental unit,Entire home/apt,195.28
+1540553592074401794,51.5188432265994,-0.1655961287074864,4,1.0,1.0,1.0,1.0,Westminster,Entire rental unit,Entire home/apt,174.04
+27028145,51.52708053588867,-0.1365090012550354,2,2.0,1.0,1.0,1.0,Camden,Private room in rental unit,Private room,78.06
+943444603884588521,51.53549,-0.13136,1,1.0,1.0,1.0,6.0,Camden,Private room in home,Private room,55.43
+587416305424520345,51.51891,-0.07948,3,1.0,1.0,2.0,1.0,City of London,Entire rental unit,Entire home/apt,246.77
+28552875,51.51605,-0.18089,2,1.0,1.0,1.0,3.0,Westminster,Private room in rental unit,Private room,111.11
+1269689066457322494,51.52466697329922,-0.1378449051588271,6,2.0,1.0,3.0,1.0,Camden,Private room in home,Private room,91.51
+951075271040047500,51.5150938,-0.1232536,11,3.0,3.0,6.0,1.0,Camden,Entire condo,Entire home/apt,475.86
+607852797230848531,51.495605,-0.181745,6,3.0,3.0,3.0,1.0,Kensington and Chelsea,Entire condo,Entire home/apt,559.34
+44100862,51.480164,-0.184602,4,1.0,1.0,4.0,1.0,Kensington and Chelsea,Entire condo,Entire home/apt,225.24
+1522543765459052153,51.53563,-0.17085,8,1.0,2.0,2.0,4.0,Westminster,Entire rental unit,Entire home/apt,295.01
+24650780,51.53059,-0.12201,2,1.0,1.0,1.0,1.0,Camden,Private room in rental unit,Private room,82.61
+1460785624476475729,51.5156935,-0.1328542,6,3.0,3.0,3.0,2.0,Westminster,Entire rental unit,Entire home/apt,781.14
+1484649119380158356,51.51872489208996,-0.1231332453844045,4,1.0,1.0,3.0,2.0,Camden,Entire condo,Entire home/apt,187.42
+768789319041511210,51.52162083864456,-0.1586094126105308,6,3.5,3.0,3.0,5.0,Westminster,Entire rental unit,Entire home/apt,774.53
+634134399422789079,51.48548996688032,-0.1711952716461547,4,1.0,1.0,2.0,1.0,Kensington and Chelsea,Entire condo,Entire home/apt,267.16
+1082344409257582266,51.4958895,-0.1649135,6,0.5,0.0,3.0,1.0,Kensington and Chelsea,Entire rental unit,Entire home/apt,340.44
+1360112467010436886,51.49374,-0.20197,4,2.0,2.0,2.0,3.0,Kensington and Chelsea,Entire serviced apartment,Entire home/apt,330.61
+1411083594938646034,51.49122,-0.13007,2,1.0,1.0,1.0,2.0,Westminster,Private room in home,Private room,104.25
+1544231461181735781,51.49405,-0.18676,2,1.0,1.0,1.0,2.0,Kensington and Chelsea,Entire serviced apartment,Entire home/apt,202.68
+676174099255535802,51.52116209360014,-0.1641977950930595,3,1.0,1.0,1.0,1.0,Westminster,Entire condo,Entire home/apt,200.07
+1555720757434615183,51.5115369,-0.1863921,2,1.0,1.0,1.0,1.0,Westminster,Entire rental unit,Entire home/apt,174.35
+1202644798299550845,51.52714,-0.16579,2,2.5,1.0,1.0,3.0,Westminster,Private room in rental unit,Private room,107.7
+38398941,51.54472,-0.16378,1,1.0,1.0,1.0,4.0,Camden,Private room in townhouse,Private room,83.3
+923721006621748455,51.53001,-0.20286,3,1.0,1.0,1.0,4.0,Westminster,Entire condo,Entire home/apt,169.22
+1366604519809835075,51.52163290000001,-0.1099519,4,2.0,2.0,2.0,1.0,Camden,Entire rental unit,Entire home/apt,396.89
+52560986,51.5161,-0.17186,2,1.0,1.0,1.0,1.0,Westminster,Private room in bed and breakfast,Private room,100.12
+1522486377770981888,51.53527,-0.16911,8,2.0,3.0,4.0,4.0,Westminster,Entire rental unit,Entire home/apt,347.7
+1238553333750390123,51.51324437880501,-0.1867117549501178,6,2.0,2.0,3.0,1.0,Westminster,Entire rental unit,Entire home/apt,416.62
+1602986491565957997,51.48808,-0.1343,5,1.0,2.0,3.0,7.0,Westminster,Entire rental unit,Entire home/apt,407.41
+12103181,51.54913,-0.16157,2,1.0,1.0,1.0,3.0,Camden,Private room in rental unit,Private room,111.35
+1088229250037451173,51.52666,-0.17936,6,2.0,3.0,3.0,1.0,Westminster,Entire rental unit,Entire home/apt,339.26
+1380347388340290999,51.50929,-0.19418,2,1.0,1.0,1.0,1.0,Kensington and Chelsea,Entire rental unit,Entire home/apt,140.74
+1464785428187426184,51.5137773,-0.1893618,3,1.0,1.0,2.0,1.0,Westminster,Entire condo,Entire home/apt,179.41
+1080512061943460565,51.496659650685885,-0.1321098580956459,5,1.0,3.0,3.0,1.0,Westminster,Entire rental unit,Entire home/apt,325.95
+41953005,51.49066,-0.19082,5,2.5,2.0,3.0,2.0,Kensington and Chelsea,Entire serviced apartment,Entire home/apt,343.24
+1573094459200562136,51.49223,-0.19591,4,1.0,0.0,2.0,2.0,Kensington and Chelsea,Entire condo,Entire home/apt,199.22
+928023642076041347,51.5219444,-0.113878,8,2.0,2.0,3.0,3.0,Camden,Entire rental unit,Entire home/apt,373.68
+37646176,51.49855,-0.13527,2,1.0,1.0,1.0,1.0,Westminster,Entire condo,Entire home/apt,464.03
+1617594550089872124,51.48281958543327,-0.1854304385241073,2,1.0,1.0,1.0,1.0,Kensington and Chelsea,Entire rental unit,Entire home/apt,179.05
+1227359208815340999,51.49136,-0.16474,2,1.0,0.0,1.0,1.0,Kensington and Chelsea,Entire rental unit,Entire home/apt,224.8
+825880997817628461,51.5012625060997,-0.1932758014249363,4,1.0,1.0,2.0,1.0,Kensington and Chelsea,Entire rental unit,Entire home/apt,179.18
+4306630,51.51683,-0.19732,6,2.5,3.0,4.0,3.0,Westminster,Entire rental unit,Entire home/apt,403.73
+1645633114246255247,51.48028660945142,-0.1812083425219279,11,3.5,5.0,7.0,1.0,Kensington and Chelsea,Entire home,Entire home/apt,742.71
+1399883227006667792,51.52241704611281,-0.1746217708980108,3,1.0,1.0,0.0,1.0,Westminster,Entire serviced apartment,Entire home/apt,140.17
+772301762164752786,51.52501,-0.16134,5,1.5,3.0,4.0,3.0,Westminster,Entire rental unit,Entire home/apt,402.93
+1498613385891023973,51.54789590649258,-0.1539793748470732,6,2.0,2.0,3.0,3.0,Camden,Entire rental unit,Entire home/apt,269.13
+1548028213724745098,51.4919,-0.19277,2,1.0,0.0,1.0,1.0,Kensington and Chelsea,Entire rental unit,Entire home/apt,150.95
+1223085522083603243,51.54964,-0.18051,2,1.0,1.0,1.0,3.0,Camden,Entire rental unit,Entire home/apt,152.36
+558171908227552259,51.50073,-0.2116,2,1.0,2.0,2.0,3.0,Kensington and Chelsea,Private room in condo,Private room,110.99
+9190534,51.50757,-0.20114,4,1.0,2.0,2.0,4.0,Kensington and Chelsea,Entire rental unit,Entire home/apt,265.59
+1202143798603250170,51.51986062797824,-0.1686999436679616,7,2.0,4.0,4.0,1.0,Westminster,Entire rental unit,Entire home/apt,406.7
+645529565115288210,51.5193333,-0.1089356,8,1.0,2.0,5.0,1.0,Camden,Entire condo,Entire home/apt,285.83
+1373286316369078710,51.51139,-0.12974,2,0.0,1.0,1.0,2.0,Westminster,Private room in rental unit,Private room,140.44
+1592628105562257240,51.54456086954056,-0.1520933210849762,4,1.0,1.0,1.0,1.0,Camden,Private room in rental unit,Private room,101.19
+1266043638981846792,51.52055400800821,-0.1782899422560517,2,1.5,1.0,1.0,1.0,Westminster,Private room in rental unit,Private room,86.31
+1375481937277041573,51.517677016497714,-0.0775321182751812,2,1.0,1.0,2.0,1.0,City of London,Entire rental unit,Entire home/apt,227.43
+795407345656882664,51.4957523,-0.2034893,3,2.0,1.0,1.0,3.0,Kensington and Chelsea,Entire condo,Entire home/apt,285.23
+41705658,51.499,-0.16857,8,5.0,5.0,6.0,3.0,Kensington and Chelsea,Entire rental unit,Entire home/apt,1561.98
+49726430,51.49344,-0.16535,4,1.0,1.0,2.0,3.0,Kensington and Chelsea,Entire condo,Entire home/apt,255.55
+970011306111931653,51.54161934085616,-0.1956725151965981,6,1.5,2.0,3.0,2.0,Camden,Entire rental unit,Entire home/apt,245.81
+1409921617109229275,51.51842347587809,-0.1971676733719486,2,1.0,1.0,1.0,2.0,Westminster,Entire rental unit,Entire home/apt,156.21
+871763081654452843,51.520382454298826,-0.1780826409290267,1,1.0,1.0,1.0,1.0,Westminster,Private room in rental unit,Private room,94.43
+11151350,51.5139475,-0.1307956,4,1.0,0.0,2.0,3.0,Westminster,Entire rental unit,Entire home/apt,272.15
+1534199181530280266,51.54867,-0.19082,2,1.0,1.0,1.0,1.0,Camden,Entire rental unit,Entire home/apt,141.39
+507677,51.52221,-0.21734,2,1.0,1.0,2.0,1.0,Kensington and Chelsea,Private room,Private room,125.1
+1622414593592094388,51.53845,-0.18513,2,1.0,1.0,1.0,1.0,Camden,Private room in condo,Private room,113.35
+1486145226368087747,51.52894577308593,-0.1175490760574282,3,1.0,1.0,1.0,1.0,Camden,Entire rental unit,Entire home/apt,182.57
+9542109,51.53537,-0.1416,2,1.0,1.0,2.0,1.0,Camden,Entire condo,Entire home/apt,266.52
+1069245205354368365,51.50007947090897,-0.188209904949015,4,2.0,2.0,2.0,1.0,Kensington and Chelsea,Entire rental unit,Entire home/apt,506.76
+1432527370480747382,51.5137926,-0.1349589,3,1.0,1.0,1.0,2.0,Westminster,Entire rental unit,Entire home/apt,252.44
+1120714518158429427,51.49138,-0.14372,2,1.0,1.0,1.0,1.0,Westminster,Room in hotel,Private room,151.26
+728133907934885096,51.51386,-0.15641,7,2.5,2.0,3.0,2.0,Westminster,Entire rental unit,Entire home/apt,455.73
+903475373158378426,51.52014,-0.18067,6,2.0,1.0,4.0,1.0,Westminster,Entire rental unit,Entire home/apt,309.85
+1155724708159581023,51.51642,-0.12276,4,2.0,2.0,2.0,2.0,Camden,Entire rental unit,Entire home/apt,452.06
+973842517025147302,51.5171,-0.20185,4,1.0,2.0,2.0,2.0,Kensington and Chelsea,Entire rental unit,Entire home/apt,212.99
+1367319318673782697,51.52019692842657,-0.1363131291630503,6,1.0,1.0,3.0,1.0,Camden,Entire rental unit,Entire home/apt,288.5
+892845341989452427,51.501693908405706,-0.2123176037048257,4,2.0,2.0,2.0,1.0,Kensington and Chelsea,Entire rental unit,Entire home/apt,295.9
+1557251102359956738,51.54754541599728,-0.203752966256112,3,1.0,1.0,2.0,2.0,Camden,Entire rental unit,Entire home/apt,141.69
+609872128493621171,51.48845,-0.17939,3,1.0,1.0,2.0,2.0,Kensington and Chelsea,Entire serviced apartment,Entire home/apt,182.89
+10673094,51.5145378112793,-0.1347039937973022,4,1.0,1.0,2.0,3.0,Westminster,Entire rental unit,Entire home/apt,308.67
+1465307365405225758,51.5164056,-0.1901467,4,1.0,2.0,2.0,1.0,Westminster,Entire rental unit,Entire home/apt,239.57
+1479696852519386234,51.51294,-0.21678,3,1.0,1.0,2.0,2.0,Kensington and Chelsea,Entire rental unit,Entire home/apt,186.88
+1537559331290564380,51.52245,-0.09672,2,1.0,1.0,1.0,1.0,City of London,Entire condo,Entire home/apt,204.86
+8042865,51.52171,-0.16151,4,2.0,2.0,0.0,1.0,Westminster,Private room in rental unit,Private room,264.11
+1303531132432659684,51.5134959,-0.1417703,6,3.0,3.0,3.0,3.0,Westminster,Entire rental unit,Entire home/apt,804.86
+1605839282682959222,51.49978799605678,-0.1894260672044501,4,1.0,2.0,2.0,2.0,Kensington and Chelsea,Entire rental unit,Entire home/apt,236.83
+830415323934565611,51.51309,-0.07489,2,1.0,1.0,1.0,3.0,City of London,Private room in rental unit,Private room,121.77
+1054236502017850235,51.4858943,-0.1372955,5,2.0,2.0,4.0,2.0,Westminster,Entire rental unit,Entire home/apt,468.3
+51939539,51.50712,-0.14627,2,1.5,1.0,1.0,3.0,Westminster,Private room in condo,Private room,151.39
+782366793219020531,51.5124,-0.19407,2,1.0,1.0,1.0,1.0,Westminster,Entire serviced apartment,Entire home/apt,144.02
+1448291356255220712,51.52371591788863,-0.1925256386608043,6,2.0,3.0,3.0,1.0,Westminster,Entire rental unit,Entire home/apt,315.17
+1533853810990003323,51.51932,-0.13976,6,1.0,2.0,3.0,1.0,Westminster,Entire rental unit,Entire home/apt,366.78
+1527484900982692636,51.5237,-0.16682,2,1.0,1.0,1.0,5.0,Westminster,Entire rental unit,Entire home/apt,185.09
+1029128214152900941,51.52100020411272,-0.2216300002662241,6,1.0,3.0,3.0,1.0,Kensington and Chelsea,Entire home,Entire home/apt,377.77
+10079837,51.53139,-0.21487,2,1.5,1.0,1.0,1.0,Westminster,Private room in townhouse,Private room,107.23
+6041681,51.4966,-0.18664,3,1.0,1.0,1.0,3.0,Kensington and Chelsea,Entire rental unit,Entire home/apt,224.36
+1371693623771650850,51.51154678835383,-0.1914021685862806,4,2.0,2.0,2.0,1.0,Westminster,Entire rental unit,Entire home/apt,388.71
+3872299,51.55525,-0.16457,2,1.0,1.0,1.0,2.0,Camden,Private room in condo,Private room,101.55
+1396237439579043616,51.51945422117728,-0.1356307997007316,6,1.0,2.0,2.0,1.0,Camden,Private room in condo,Private room,151.45
+957548524895491320,51.51155860000001,-0.1180704,6,1.0,2.0,3.0,1.0,Westminster,Entire rental unit,Entire home/apt,481.34
+1349084845597459207,51.51601374882184,-0.2069052681326866,3,1.0,1.0,2.0,7.0,Kensington and Chelsea,Entire rental unit,Entire home/apt,215.72
+650565005155816578,51.51977,-0.1732,2,1.0,1.0,1.0,1.0,Westminster,Entire serviced apartment,Entire home/apt,148.48
+908651163077519311,51.51294,-0.13184,4,1.0,1.0,2.0,1.0,Westminster,Entire rental unit,Entire home/apt,237.22
+1380223762623260163,51.49552205255081,-0.1424378594068072,4,2.0,1.0,3.0,1.0,Westminster,Room in hotel,Private room,145.45
+22741813,51.52548,-0.14368,3,1.0,0.0,1.0,3.0,Camden,Entire serviced apartment,Entire home/apt,199.33
+1081205800159809774,51.49746514733095,-0.1612878356158502,6,2.0,2.0,2.0,2.0,Kensington and Chelsea,Entire rental unit,Entire home/apt,325.4
+43429757,51.4878,-0.13738,2,1.0,1.0,1.0,7.0,Westminster,Entire rental unit,Entire home/apt,264.47
+28922978,51.5149,-0.18313,2,1.0,1.0,1.0,5.0,Westminster,Entire condo,Entire home/apt,178.67
+964645239971214310,51.52040083450396,-0.1582302359177577,3,1.0,1.0,2.0,1.0,Westminster,Private room in condo,Private room,112.99
+1396209005678939976,51.4936,-0.13923,4,1.0,1.0,1.0,3.0,Westminster,Entire rental unit,Entire home/apt,343.21
+1344238566796242472,51.5141,-0.19032,2,1.0,1.0,1.0,1.0,Westminster,Entire rental unit,Entire home/apt,170.11
+1633946867508809160,51.52277,-0.16299,4,2.0,2.0,2.0,2.0,Westminster,Entire rental unit,Entire home/apt,399.66
+1212222660267611800,51.5151797,-0.1232141,3,1.0,1.0,2.0,1.0,Camden,Entire rental unit,Entire home/apt,412.41
+1480693526878012391,51.5377452,-0.1419204,5,1.0,2.0,0.0,2.0,Camden,Entire rental unit,Entire home/apt,234.89
+51620134,51.5118,-0.12273,4,1.0,1.0,2.0,3.0,Westminster,Entire condo,Entire home/apt,366.28
+934848504805051285,51.50950589622291,-0.1407112800206076,6,3.0,3.0,3.0,2.0,Westminster,Entire rental unit,Entire home/apt,1078.97
+972988218010164414,51.49653,-0.13407,2,1.0,1.0,1.0,1.0,Westminster,Entire rental unit,Entire home/apt,460.92
+1263725061041307078,51.526732579740745,-0.1665388378714873,2,1.0,1.0,1.0,1.0,Westminster,Entire rental unit,Entire home/apt,155.04
+857995823430861623,51.49425478875848,-0.1858302539672895,5,2.0,2.0,2.0,6.0,Kensington and Chelsea,Entire rental unit,Entire home/apt,457.76
+897506176527738791,51.484523122931975,-0.184866227209568,4,2.0,2.0,2.0,3.0,Kensington and Chelsea,Entire rental unit,Entire home/apt,341.93
+1382023540890165573,51.49863,-0.15534,4,2.0,2.0,3.0,1.0,Westminster,Entire rental unit,Entire home/apt,488.35
+1462955959966464039,51.52706,-0.13732,2,1.0,1.0,1.0,1.0,Camden,Room in hotel,Private room,111.09
+1454906053625756754,51.518076,-0.127633,2,1.0,1.0,2.0,1.0,Camden,Room in hotel,Private room,121.99
+1152853128078703035,51.50651688116284,-0.126938559114933,4,1.0,2.0,2.0,2.0,Westminster,Entire rental unit,Entire home/apt,465.01
+35597590,51.49304,-0.18564,3,1.0,1.0,1.0,3.0,Kensington and Chelsea,Entire rental unit,Entire home/apt,237.43
+1278757555486094953,51.5018592,-0.2126455,1,1.0,1.0,1.0,1.0,Kensington and Chelsea,Room in aparthotel,Private room,77.98
+654816094685941259,51.51272,-0.19739,2,2.0,1.0,1.0,5.0,Kensington and Chelsea,Entire condo,Entire home/apt,370.59
+721085292620994106,51.52777,-0.13747,2,1.5,1.0,1.0,1.0,Camden,Private room in condo,Private room,72.99
+1320981809250646208,51.54944,-0.19085,4,1.0,2.0,2.0,7.0,Camden,Entire serviced apartment,Entire home/apt,226.24
+1422626441387618894,51.537152725351305,-0.1374021917581558,2,1.0,1.0,1.0,2.0,Camden,Entire rental unit,Entire home/apt,265.31
+1633989864851131941,51.5260612,-0.1798975,6,3.0,3.0,2.0,1.0,Westminster,Entire rental unit,Entire home/apt,556.01
+751893754352350396,51.52257,-0.1612,2,1.0,1.0,1.0,1.0,Westminster,Private room in condo,Private room,112.92
+48600182,51.49275,-0.19588,4,2.0,2.0,2.0,1.0,Kensington and Chelsea,Entire serviced apartment,Entire home/apt,414.52
+16506138,51.52679,-0.19444,2,1.0,1.0,1.0,3.0,Westminster,Private room in rental unit,Private room,112.78
+42469320,51.51465,-0.16146,2,1.0,1.0,1.0,1.0,Westminster,Private room in rental unit,Private room,116.0
+1265878046375049901,51.5269,-0.18354,1,1.0,1.0,1.0,2.0,Westminster,Private room in bed and breakfast,Private room,91.86
+1533457516205488781,51.51767,-0.18726,6,1.0,1.0,5.0,1.0,Westminster,Entire condo,Entire home/apt,183.36
+1029114932099184820,51.49433,-0.20175,4,1.0,1.0,2.0,1.0,Kensington and Chelsea,Entire rental unit,Entire home/apt,194.64
+674997299947248603,51.52594,-0.20431,5,1.0,2.0,2.0,5.0,Westminster,Entire condo,Entire home/apt,420.68
+882738068172493741,51.52145151153976,-0.1395802337078951,3,1.0,1.0,1.0,1.0,Camden,Entire rental unit,Entire home/apt,210.21
+807880689527264460,51.54315795491387,-0.1733421229458391,6,2.5,3.0,3.0,2.0,Camden,Entire rental unit,Entire home/apt,467.38
+1609370685972419611,51.49242,-0.14169,6,2.0,2.0,3.0,1.0,Westminster,Entire rental unit,Entire home/apt,502.64
+1342152,51.52594482530256,-0.1921769093502717,3,1.0,2.0,2.0,3.0,Westminster,Entire condo,Entire home/apt,266.42
+1354929308622073121,51.51849144522801,-0.1177286221736035,5,2.0,2.0,2.0,2.0,Camden,Entire rental unit,Entire home/apt,411.84
+1464615357721237115,51.5562232,-0.1811191,5,2.0,3.0,3.0,3.0,Camden,Entire rental unit,Entire home/apt,393.27
+1044109298636470501,51.4927911,-0.1638982,2,1.0,1.0,1.0,3.0,Kensington and Chelsea,Entire rental unit,Entire home/apt,258.66
+1571309472311448741,51.54445,-0.14313,13,5.0,5.0,7.0,2.0,Camden,Entire home,Entire home/apt,821.14
+39339925,51.51633,-0.18601,6,1.0,1.0,3.0,2.0,Westminster,Entire rental unit,Entire home/apt,235.62
+32223337,51.51628,-0.20148,6,1.0,2.0,3.0,1.0,Kensington and Chelsea,Entire rental unit,Entire home/apt,256.95
+956292978372532219,51.5197712,-0.1531098,2,1.0,1.0,1.0,1.0,Westminster,Room in hotel,Private room,143.52
+1127478287317059644,51.493518,-0.183554,3,1.0,1.0,,1.0,Kensington and Chelsea,Room in hotel,Private room,157.6
+1127479135613117421,51.499812,-0.160169,2,1.0,1.0,,1.0,Kensington and Chelsea,Room in hotel,Private room,273.06
+1416814798048551416,51.522,-0.12436,2,1.0,1.0,1.0,1.0,Camden,Entire rental unit,Entire home/apt,227.29
+21189339,51.5146204,-0.1428224,6,2.0,2.0,2.0,2.0,Westminster,Entire rental unit,Entire home/apt,464.97
+762743015562972600,51.51814,-0.15358,6,2.0,3.0,3.0,4.0,Westminster,Entire home,Entire home/apt,598.09
+1074438838672413937,51.52167062608151,-0.1726338145725859,3,1.0,1.0,2.0,1.0,Westminster,Entire serviced apartment,Entire home/apt,138.41
+1492951964410177574,51.493,-0.16682,2,1.0,0.0,1.0,3.0,Kensington and Chelsea,Entire rental unit,Entire home/apt,202.33
+1531771805228461574,51.49372378062116,-0.1780392543091469,2,2.5,1.0,1.0,1.0,Kensington and Chelsea,Entire home,Entire home/apt,417.36
+1555030737954090881,51.52892,-0.12804,2,0.5,1.0,1.0,1.0,Camden,Private room in rental unit,Private room,77.5
+1191170968934778965,51.5180136,-0.1259877,4,1.0,1.0,2.0,1.0,Camden,Entire rental unit,Entire home/apt,242.25
+1576834218592759007,51.48561,-0.13737,4,1.0,1.0,2.0,2.0,Westminster,Entire rental unit,Entire home/apt,237.4
+7141356,51.48962,-0.19462,7,2.0,2.0,5.0,1.0,Kensington and Chelsea,Entire rental unit,Entire home/apt,358.1
+1344241090717775228,51.55323087060696,-0.1613292147795871,6,1.0,2.0,3.0,2.0,Camden,Entire rental unit,Entire home/apt,255.73
+664932858859220717,51.5121,-0.15483,5,2.0,2.0,2.0,2.0,Westminster,Entire rental unit,Entire home/apt,505.27
+1193389884361532211,51.56525840545938,-0.1549669960709222,6,3.0,4.0,3.0,7.0,Camden,Entire home,Entire home/apt,314.53
+960611883793069765,51.51911,-0.14058,2,2.0,1.0,1.0,2.0,Westminster,Entire rental unit,Entire home/apt,381.58
+771892970139036814,51.53517,-0.13958,4,1.0,2.0,2.0,1.0,Camden,Entire rental unit,Entire home/apt,238.34
+1288437707464161173,51.4978831,-0.1450385,2,1.0,1.0,1.0,1.0,Westminster,Private room in rental unit,Private room,140.07
+909887128777412240,51.49542612768139,-0.1956955957702622,1,1.0,1.0,1.0,1.0,Kensington and Chelsea,Room in hotel,Private room,83.99
+1548632580898789084,51.52289445630328,-0.1599679687172028,2,1.0,1.0,0.0,2.0,Westminster,Entire rental unit,Entire home/apt,208.59
+1315774426032372535,51.51829088327915,-0.1640452453476297,5,1.5,2.0,4.0,1.0,Westminster,Entire rental unit,Entire home/apt,274.38
+1344991581592834964,51.5286885,-0.1199362,2,1.0,1.0,1.0,2.0,Camden,Private room in rental unit,Private room,99.84
+40894137,51.52896,-0.1231,3,1.5,1.0,2.0,1.0,Camden,Private room in rental unit,Private room,102.82
+1014277119520435187,51.51084,-0.18879,4,1.0,1.0,2.0,2.0,Westminster,Entire rental unit,Entire home/apt,191.14
+1462946215659513250,51.5271419,-0.1276373,2,1.0,1.0,1.0,1.0,Camden,Room in hotel,Private room,119.12
+42926276,51.51031,-0.12793,6,2.0,3.0,3.0,2.0,Westminster,Entire rental unit,Entire home/apt,667.94
+675943879692111045,51.50996,-0.12399,4,1.0,2.0,2.0,3.0,Westminster,Entire place,Entire home/apt,427.66
+1417308222887177790,51.51507,-0.18763,4,1.0,1.0,2.0,1.0,Westminster,Entire rental unit,Entire home/apt,176.51
+1565189140182502513,51.501096,-0.1810687,14,7.0,8.0,10.0,3.0,Kensington and Chelsea,Entire home,Entire home/apt,1870.88
+1409185217789022289,51.48652,-0.17608,2,1.0,1.0,1.0,1.0,Kensington and Chelsea,Entire condo,Entire home/apt,206.76
+1024701193244548270,51.5098195,-0.2052812,3,2.0,2.0,2.0,6.0,Kensington and Chelsea,Entire rental unit,Entire home/apt,338.46
+1204548864594642612,51.4940531,-0.1858145,3,1.0,1.0,1.0,3.0,Kensington and Chelsea,Entire rental unit,Entire home/apt,239.73
+916078263517189830,51.50413203378693,-0.1467325096188846,2,1.0,1.0,1.0,1.0,Westminster,Room in hotel,Private room,219.98
+1192775029378092217,51.499403884228485,-0.1613920153442416,6,2.0,2.0,3.0,2.0,Kensington and Chelsea,Entire rental unit,Entire home/apt,339.9
+952908727827465326,51.53438587012658,-0.135322201338222,6,1.5,3.0,5.0,1.0,Camden,Entire rental unit,Entire home/apt,350.43
+1034887805372267096,51.51942,-0.2025,1,1.0,1.0,1.0,2.0,Westminster,Private room in rental unit,Private room,89.56
+928348206367123953,51.541392855165086,-0.1386125385761261,5,1.5,1.0,2.0,2.0,Camden,Entire rental unit,Entire home/apt,250.59
+1638678685149331099,51.493218384500665,-0.1665411637834353,4,1.0,1.0,2.0,3.0,Kensington and Chelsea,Entire rental unit,Entire home/apt,244.46
+1132464489447680839,51.52421,-0.19729,8,2.5,3.0,4.0,1.0,Westminster,Entire condo,Entire home/apt,388.55
+1555198595002619091,51.511391351783104,-0.2143568003601963,6,2.0,3.0,3.0,2.0,Kensington and Chelsea,Entire home,Entire home/apt,387.85
+1607296721259711116,51.50926,-0.08551,3,1.0,1.0,1.0,2.0,City of London,Entire rental unit,Entire home/apt,271.37
+1309442971659501375,51.51214,-0.18534,4,1.0,1.0,2.0,2.0,Westminster,Entire rental unit,Entire home/apt,202.26
+1458664834330143927,51.5287,-0.12091,4,1.0,1.0,2.0,1.0,Camden,Private room in rental unit,Private room,113.21
+1350803094998821678,51.4898,-0.19048,2,1.0,1.0,1.0,4.0,Kensington and Chelsea,Entire rental unit,Entire home/apt,175.61
+979769185099355648,51.53876062537486,-0.1529960289028182,2,1.0,0.0,1.0,3.0,Camden,Entire rental unit,Entire home/apt,261.25
+828905567575178971,51.51997429999999,-0.1554859,4,2.0,2.0,2.0,2.0,Westminster,Entire serviced apartment,Entire home/apt,394.21
+1642820818504822958,51.52947,-0.14228,6,1.0,2.0,3.0,1.0,Camden,Entire rental unit,Entire home/apt,295.8
+52626476,51.51996,-0.15837,7,2.0,3.0,4.0,5.0,Westminster,Entire rental unit,Entire home/apt,512.07
+1508521804813795551,51.54425990874083,-0.1992558089808071,6,2.0,2.0,3.0,2.0,Camden,Entire rental unit,Entire home/apt,292.34
+1274580017298364720,51.51088,-0.08504,4,2.0,2.0,2.0,4.0,City of London,Entire rental unit,Entire home/apt,421.78
+679554721493975483,51.4925781,-0.1401215,4,2.0,2.0,2.0,1.0,Westminster,Entire vacation home,Entire home/apt,462.49
+990705011287751809,51.539998,-0.1330185,8,3.0,3.0,4.0,1.0,Camden,Entire home,Entire home/apt,458.04
+1521575070786148483,51.51752635433357,-0.1247655713247548,7,2.0,3.0,4.0,2.0,Camden,Entire rental unit,Entire home/apt,480.37
+1603668634396748750,51.52202,-0.15751,2,1.0,1.0,0.0,1.0,Westminster,Private room in rental unit,Private room,96.46
+1412121821445670085,51.53029422613021,-0.1315711393612984,8,1.5,4.0,4.0,2.0,Camden,Entire rental unit,Entire home/apt,392.09
+1441890566451823698,51.52164,-0.17431,4,1.0,1.0,2.0,2.0,Westminster,Entire rental unit,Entire home/apt,173.62
+1442198867332186804,51.4841135,-0.1871225,5,2.0,2.0,2.0,3.0,Kensington and Chelsea,Entire home,Entire home/apt,331.88
+1387798354267154055,51.51293442811528,-0.1929481203142595,2,1.0,1.0,1.0,1.0,Westminster,Entire rental unit,Entire home/apt,139.5
+908590153671537815,51.51098942023138,-0.1271804112336944,2,2.0,1.0,1.0,1.0,Westminster,Private room in guest suite,Private room,157.46
+1365960759757154229,51.49228,-0.1627,2,1.0,1.0,1.0,2.0,Kensington and Chelsea,Entire rental unit,Entire home/apt,225.69
+1194463465265516236,51.50614,-0.14777,5,2.0,2.0,2.0,2.0,Westminster,Entire rental unit,Entire home/apt,428.74
+975108204266330569,51.4929405,-0.1952767,5,1.5,2.0,3.0,2.0,Kensington and Chelsea,Entire rental unit,Entire home/apt,261.5
+1277381924419926475,51.51683327316033,-0.1975093402981861,2,1.0,1.0,1.0,3.0,Westminster,Entire rental unit,Entire home/apt,188.04
+910005211546120351,51.51685579999999,-0.1651422,3,1.0,0.0,1.0,1.0,Westminster,Entire rental unit,Entire home/apt,162.2
+910791139299077077,51.52961,-0.20139,2,1.0,1.0,1.0,5.0,Westminster,Entire rental unit,Entire home/apt,149.45
+1569040673712030374,51.5207,-0.16709,4,1.0,1.0,2.0,1.0,Westminster,Entire rental unit,Entire home/apt,170.63
+1623989241898106829,51.51783367836357,-0.1690708468794868,5,1.5,2.0,3.0,2.0,Westminster,Entire rental unit,Entire home/apt,228.84
+1326740679208755355,51.5357,-0.13963,2,1.5,1.0,1.0,1.0,Camden,Private room in rental unit,Private room,93.74
+1064605243830756230,51.5278053,-0.1160731,6,2.0,3.0,3.0,1.0,Camden,Entire rental unit,Entire home/apt,400.37
+2145993,51.5111,-0.19825,2,1.0,1.0,1.0,1.0,Kensington and Chelsea,Entire rental unit,Entire home/apt,168.16
+1348694430402537442,51.51426668658481,-0.1211585163089258,2,1.0,1.0,1.0,1.0,Westminster,Entire rental unit,Entire home/apt,266.99
+703344572655228591,51.52204,-0.17777,3,1.0,1.0,2.0,3.0,Westminster,Entire condo,Entire home/apt,172.38
+1393587480291402776,51.522187769426594,-0.1703486851313262,2,1.0,1.0,1.0,1.0,Westminster,Room in hotel,Private room,99.66
+878753712428635145,51.52027191684375,-0.1501820961203068,6,1.0,3.0,3.0,3.0,Westminster,Entire condo,Entire home/apt,372.84
+789910076713569045,51.528366218923296,-0.1900011135022772,2,2.0,1.0,1.0,1.0,Westminster,Private room in home,Private room,100.26
+1216042982691799062,51.53327642219692,-0.1381194054366071,8,1.0,2.0,4.0,1.0,Camden,Entire rental unit,Entire home/apt,292.1
+1118827224393216371,51.49424,-0.13996,2,2.0,1.0,1.0,1.0,Westminster,Private room in townhouse,Private room,96.99
+1254861025017987783,51.4934063,-0.1682741,5,1.0,2.0,3.0,3.0,Kensington and Chelsea,Entire rental unit,Entire home/apt,386.79
+1534026348808543562,51.49487,-0.13071,2,2.0,1.0,1.0,2.0,Westminster,Private room in rental unit,Private room,116.06
+1036181657618293403,51.4979358,-0.1560504,6,2.0,3.0,3.0,5.0,Westminster,Entire serviced apartment,Entire home/apt,575.0
+1516728979490211014,51.52567,-0.13858,7,1.0,3.0,4.0,1.0,Camden,Entire rental unit,Entire home/apt,339.4
+1587002262924398600,51.51448250000001,-0.1771606,2,1.0,1.0,1.0,1.0,Westminster,Private room in serviced apartment,Private room,150.0
+742764082408314293,51.52457,-0.14116,2,1.0,1.0,1.0,2.0,Camden,Entire condo,Entire home/apt,203.93
+1242872098184291260,51.5112,-0.1320881,2,1.0,1.0,1.0,1.0,Westminster,Entire rental unit,Entire home/apt,202.95
+12961723,51.51949,-0.11628,7,2.0,3.0,3.0,6.0,Camden,Entire rental unit,Entire home/apt,477.03
+1044721864282198650,51.5446,-0.15389,2,1.0,1.0,1.0,7.0,Camden,Entire rental unit,Entire home/apt,181.9
+1280466091254895084,51.5291913785512,-0.1215495600557414,3,1.0,1.0,2.0,1.0,Camden,Entire rental unit,Entire home/apt,170.03
+1173932491194631785,51.51087898874805,-0.1825023474051604,2,1.0,1.0,1.0,2.0,Westminster,Entire rental unit,Entire home/apt,157.32
+985220858762800158,51.54604697174747,-0.171566296115669,3,1.0,1.0,2.0,2.0,Camden,Entire rental unit,Entire home/apt,165.93
+1295447369256202674,51.49386,-0.16816,6,3.0,3.0,4.0,2.0,Kensington and Chelsea,Entire rental unit,Entire home/apt,514.66
+1425110,51.55017,-0.19435,2,1.0,1.0,1.0,1.0,Camden,Private room in home,Private room,101.69
+1264565022623117659,51.54463,-0.17303,4,1.0,0.0,2.0,2.0,Camden,Entire rental unit,Entire home/apt,176.08
+38171113,51.51526,-0.15468,4,2.0,2.0,3.0,3.0,Westminster,Entire rental unit,Entire home/apt,523.24
+1579379475890990580,51.52519,-0.1772,3,1.0,2.0,2.0,1.0,Westminster,Entire rental unit,Entire home/apt,232.06
+1639948924191459946,51.52963,-0.12107,4,2.0,2.0,2.0,3.0,Camden,Entire rental unit,Entire home/apt,395.53
+1325288771559743110,51.50481,-0.19298,4,1.0,2.0,3.0,3.0,Kensington and Chelsea,Entire rental unit,Entire home/apt,261.18
+1533234342213274533,51.52729,-0.16512,4,1.0,2.0,2.0,3.0,Westminster,Entire rental unit,Entire home/apt,380.99
+1285001126639315122,51.5260469672006,-0.2034935655726412,6,1.5,3.0,2.0,2.0,Westminster,Entire home,Entire home/apt,265.14
+1616027233363783043,51.5127781,-0.1571418,4,2.0,2.0,2.0,6.0,Westminster,Entire rental unit,Entire home/apt,562.11
+1070933366351776139,51.5148959,-0.108694,2,1.0,1.0,1.0,3.0,City of London,Entire serviced apartment,Entire home/apt,264.53
+1221157403699455105,51.5133602,-0.1929587,3,1.0,0.0,2.0,3.0,Westminster,Entire serviced apartment,Entire home/apt,141.34
+1360871754963780339,51.48353892719935,-0.1858103504245833,10,3.0,4.0,5.0,1.0,Kensington and Chelsea,Entire villa,Entire home/apt,694.8
+1183766707155304455,51.4958547,-0.1891299,4,1.0,1.0,,1.0,Kensington and Chelsea,Room in hotel,Private room,126.89
+1578164845264026485,51.49141849999999,-0.1794019,4,1.0,2.0,2.0,2.0,Kensington and Chelsea,Entire serviced apartment,Entire home/apt,350.65
+1529022512758531427,51.51566,-0.20184,2,1.0,1.0,2.0,3.0,Kensington and Chelsea,Entire rental unit,Entire home/apt,200.57
+1629376455801502798,51.4951257,-0.1783671,1,1.0,1.0,0.0,1.0,Kensington and Chelsea,Room in hotel,Private room,105.43
+45268680,51.51678,-0.15649,1,0.5,1.0,1.0,1.0,Westminster,Room in hotel,Private room,130.4
+1612525321121931117,51.4972199,-0.1843686,4,2.0,2.0,2.0,1.0,Kensington and Chelsea,Entire rental unit,Entire home/apt,595.92
+1797438,51.51335,-0.2029,4,2.0,2.0,2.0,3.0,Kensington and Chelsea,Entire condo,Entire home/apt,358.85
+1313503,51.51923,-0.14082,3,1.0,1.0,2.0,1.0,Westminster,Entire rental unit,Entire home/apt,210.11
+1497763110820806982,51.51941975608483,-0.1405221613769547,5,2.0,2.0,3.0,2.0,Westminster,Entire rental unit,Entire home/apt,439.24
+1303610364207393821,51.5165108,-0.1109428,4,1.0,1.0,2.0,2.0,City of London,Entire rental unit,Entire home/apt,251.21
+1593538306540791032,51.5147564,-0.1773747,2,1.0,0.0,1.0,1.0,Westminster,Entire condo,Entire home/apt,131.84
+691043640095025953,51.52978,-0.12371,5,1.0,1.0,3.0,1.0,Camden,Private room in condo,Private room,116.33
+1610301318646554665,51.51319,-0.20542,2,1.0,1.0,1.0,5.0,Kensington and Chelsea,Entire rental unit,Entire home/apt,206.57
+701198219178824027,51.52739,-0.21168,6,1.5,3.0,3.0,1.0,Westminster,Entire home,Entire home/apt,254.7
+6947277,51.5137,-0.17677,4,1.0,2.0,2.0,4.0,Westminster,Entire rental unit,Entire home/apt,310.82
+20825059,51.4964,-0.19015,4,2.0,2.0,2.0,2.0,Kensington and Chelsea,Entire rental unit,Entire home/apt,353.05
+962977340656647479,51.48942,-0.12912,2,1.0,1.0,1.0,1.0,Westminster,Entire rental unit,Entire home/apt,267.62
+752034423215137900,51.53952413409239,-0.1345178112387657,5,1.0,2.0,3.0,1.0,Camden,Entire condo,Entire home/apt,236.24
+734541918277216556,51.50453,-0.19608,1,1.0,1.0,2.0,4.0,Kensington and Chelsea,Private room in bed and breakfast,Private room,70.81
+1352150705875917265,51.514299664028975,-0.1749642109094736,2,1.0,1.0,1.0,1.0,Westminster,Entire rental unit,Entire home/apt,168.78
+38058053,51.51295,-0.1415,5,1.0,1.0,3.0,1.0,Westminster,Entire rental unit,Entire home/apt,289.56
+610654166599999386,51.51662063598633,-0.2109349966049194,4,1.0,2.0,2.0,2.0,Kensington and Chelsea,Entire rental unit,Entire home/apt,234.63
+1512979986696204918,51.55408,-0.15403,1,1.0,1.0,1.0,3.0,Camden,Private room in rental unit,Private room,95.14
+1441202942068559503,51.5305809,-0.1993003,8,2.0,4.0,5.0,4.0,Westminster,Entire rental unit,Entire home/apt,349.38
+1645714601020583644,51.49571782071634,-0.1800036890260733,2,1.0,1.0,1.0,1.0,Kensington and Chelsea,Entire rental unit,Entire home/apt,301.44
+1180472489287786252,51.534117932313976,-0.1395107082278412,2,1.0,1.0,1.0,1.0,Camden,Entire rental unit,Entire home/apt,211.79
+1542069060420190390,51.53644,-0.18558,11,2.0,2.0,6.0,5.0,Westminster,Entire home,Entire home/apt,375.55
+1502212550365360402,51.5163,-0.1743,3,1.0,1.0,3.0,1.0,Westminster,Room in hotel,Private room,101.12
+28492377,51.527442932128906,-0.1367339938879013,3,2.5,1.0,2.0,1.0,Camden,Private room in home,Private room,90.45
+851981002347946157,51.50613,-0.20474,6,2.0,3.0,3.0,3.0,Kensington and Chelsea,Entire home,Entire home/apt,484.1
+37209799,51.50416,-0.21614,3,1.5,1.0,2.0,2.0,Kensington and Chelsea,Entire rental unit,Entire home/apt,228.73
+36057667,51.5167544,-0.1102273,2,1.0,1.0,1.0,1.0,City of London,Room in aparthotel,Entire home/apt,206.23
+862181907942497744,51.49377,-0.14281,5,2.5,3.0,3.0,1.0,Westminster,Entire rental unit,Entire home/apt,620.1
