@@ -1,0 +1,16 @@
+FROM python:3.12-slim
+
+ENV PYTHONUNBUFFERED=1 \
+    PYTHONDONTWRITEBYTECODE=1 \
+    PIP_NO_CACHE_DIR=1
+
+WORKDIR /app
+
+COPY requirements-train.txt .
+RUN pip install -r requirements-train.txt
+
+COPY src/train.py ./src/train.py
+
+ENV MODEL_DIR=/models
+
+CMD ["python", "src/train.py"]
